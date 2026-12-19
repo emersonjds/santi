@@ -1,0 +1,289 @@
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "files": {
+    "includes": [
+      "**",
+      "!dist",
+      "!coverage",
+      "!playwright-report",
+      "!test-results",
+      "!pnpm-lock.yaml",
+      "!openapi.json",
+      "!src/app/routeTree.gen.ts",
+      "!src/shared/api/schema.d.ts"
+    ]
+  },
+  "formatter": {
+    "enabled": true,
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineWidth": 80,
+    "lineEnding": "lf"
+  },
+  "javascript": {
+    "formatter": {
+      "quoteStyle": "single",
+      "jsxQuoteStyle": "single",
+      "semicolons": "asNeeded",
+      "trailingCommas": "es5",
+      "arrowParentheses": "always",
+      "bracketSpacing": true
+    }
+  },
+  "tailwind": {
+    "stylesheet": "./src/app/styles/index.css",
+    "mergeFunctions": ["cn", "clsx"]
+  },
+  "assist": {
+    "actions": {
+      "source": {
+        "organizeImports": {
+          "level": "on",
+          "options": {
+            "groups": [
+              "path",
+              "vite",
+              "@vitejs/**",
+              "react",
+              "react-dom/client",
+              "react/**",
+              "zod",
+              "react-hook-form",
+              "@radix-ui/**",
+              "@hookform/resolvers/zod",
+              "@tanstack/**",
+              [
+                ":PACKAGE:",
+                ":NODE:",
+                ":PACKAGE_WITH_PROTOCOL:",
+                ":URL:",
+                "!@/**"
+              ],
+              "@/app/**",
+              "@/pages/**",
+              "@/widgets/**",
+              "@/features/**",
+              "@/entities/**",
+              "@/shared/**",
+              "@/test/**",
+              ":PATH:"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "path": "./biome-plugins/raw-copy.grit",
+      "includes": [
+        "src/pages/account/account-page.tsx",
+        "src/features/account/change-password-form.tsx",
+        "src/features/account/delete-account-button.tsx",
+        "src/features/account/delete-account-dialog.tsx",
+        "src/features/account/display-name-field.tsx",
+        "src/features/account/export-data-button.tsx",
+        "src/features/account/language-control.tsx",
+        "src/features/account/sessions-list.tsx",
+        "src/features/account/theme-control.tsx",
+        "src/features/account/time-zone-control.tsx",
+        "src/features/account/time-zone-picker.tsx",
+        "src/features/api-token/create-token-form.tsx",
+        "src/features/api-token/revoke-token-button.tsx",
+        "src/features/api-token/revoke-token-dialog.tsx",
+        "src/widgets/app-shell/account-button.tsx",
+        "src/widgets/app-shell/account-menu.tsx",
+        "src/widgets/app-shell/app-shell.tsx",
+        "src/widgets/app-shell/app-sidebar.tsx",
+        "src/widgets/app-shell/create-button.tsx",
+        "src/widgets/app-shell/notifications-button.tsx",
+        "src/widgets/app-shell/notifications-menu.tsx",
+        "src/widgets/app-shell/project-actions-button.tsx",
+        "src/widgets/app-shell/project-sections.tsx",
+        "src/widgets/app-shell/shortcut-sheet.tsx",
+        "src/widgets/app-shell/shortcuts.tsx",
+        "src/widgets/app-shell/sidebar-entries.tsx",
+        "src/widgets/app-shell/tour-host.tsx",
+        "src/widgets/app-shell/welcome-tour.tsx"
+      ]
+    }
+  ],
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended",
+      "suspicious": {
+        "noConsole": "error",
+        "noArrayIndexKey": "off",
+        "noAssignInExpressions": "off",
+        "noDuplicateTestHooks": "off",
+        "useIterableCallbackReturn": "off",
+        "noDocumentCookie": "off",
+        "noTemplateCurlyInString": "off"
+      },
+      "correctness": {
+        "noUnusedVariables": {
+          "level": "error",
+          "options": {
+            "ignoreRestSiblings": true
+          }
+        },
+        "noUnusedImports": "error",
+        "useExhaustiveDependencies": "warn",
+        "useHookAtTopLevel": "error",
+        "noComponentHookFactories": "off",
+        "noInnerDeclarations": "off"
+      },
+      "style": {
+        "useImportType": "error",
+        "useComponentExportOnlyModules": {
+          "level": "warn",
+          "options": {
+            "allowConstantExport": true
+          }
+        },
+        "noNonNullAssertion": "off"
+      },
+      "nursery": {
+        "useTailwindSortedClasses": "error"
+      },
+      "a11y": "off",
+      "complexity": {
+        "noImportantStyles": "off",
+        "useArrowFunction": "off"
+      },
+      "performance": {
+        "noAccumulatingSpread": "off"
+      }
+    },
+    "includes": ["**/*.ts", "**/*.tsx", "!src/shared/ui"]
+  },
+  "overrides": [
+    {
+      "includes": ["src/pages/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": ["@/app/**"],
+                    "message": "pages imports only from layers below it (FSD, D37)."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["src/widgets/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": ["@/app/**", "@/pages/**"],
+                    "message": "widgets imports only from layers below it (FSD, D37)."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["src/features/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": ["@/app/**", "@/pages/**", "@/widgets/**"],
+                    "message": "features imports only from layers below it (FSD, D37)."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["src/entities/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": [
+                      "@/app/**",
+                      "@/pages/**",
+                      "@/widgets/**",
+                      "@/features/**"
+                    ],
+                    "message": "entities imports only from layers below it (FSD, D37)."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["src/shared/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": [
+                      "@/app/**",
+                      "@/pages/**",
+                      "@/widgets/**",
+                      "@/features/**",
+                      "@/entities/**"
+                    ],
+                    "message": "shared imports only from layers below it (FSD, D37)."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "css": {
+    "formatter": {
+      "quoteStyle": "single"
+    }
+  },
+  "yaml": {
+    "formatter": {
+      "quoteStyle": "single"
+    }
+  }
+}
