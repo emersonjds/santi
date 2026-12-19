@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { OPS_BOARD, WEB_BOARD, card } from '@/test/stub-api'
+import { card, OPS_BOARD, WEB_BOARD } from '@/test/stub-api'
 import {
   insertCard,
   moveCard,

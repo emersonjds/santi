@@ -395,23 +395,26 @@
         position: absolute;
         inset: 0;
         left: calc(
-          round(down, var(--typed) * var(--n), 1) / var(--n) * var(--shown) *
-            (100% + 2ch)
+          round(down, var(--typed) * var(--n), 1) /
+          var(--n) *
+          var(--shown) *
+          (100% + 2ch)
         );
         border-left: 2px solid
           rgb(
             184 171 241 /
-              calc(
-                clamp(0, var(--typed) * 1000, 1) *
-                  clamp(0, (1 - var(--typed)) * 1000, 1)
-              )
+            calc(
+              clamp(0, var(--typed) * 1000, 1) *
+              clamp(0, (1 - var(--typed)) * 1000, 1)
+            )
           );
         background: #172033;
         content: '';
       }
       .terminal .comment {
         opacity: calc(
-          clamp(0, (var(--now) - var(--at)) / 0.4, 1) * var(--shown)
+          clamp(0, (var(--now) - var(--at)) / 0.4, 1) *
+          var(--shown)
         );
       }
     }

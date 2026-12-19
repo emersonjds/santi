@@ -4,10 +4,10 @@ import type * as SortableBoardModule from '@/features/move-issue/sortable-board'
 import type * as IssueCardModule from '@/entities/issue/issue-card'
 import { renderApp } from '@/test/render-app'
 import {
+  inProjects,
   OPS,
   OPS_BOARD,
   OPS_SETTINGS,
-  inProjects,
   routeOf,
 } from '@/test/stub-api'
 import type * as BoardColumnModule from './board-column'

@@ -98,7 +98,7 @@ Web UI, from `web/` (Node 24+, pnpm; component tests run in Chromium, install it
 once with `pnpm exec playwright install chromium`):
 
 ```bash
-pnpm typecheck && pnpm lint && pnpm test:coverage && pnpm build && pnpm size && pnpm audit --prod
+pnpm typecheck && pnpm lint && pnpm format:check && pnpm test:coverage && pnpm build && pnpm size && pnpm audit --prod
 ```
 
 End to end, Playwright against a running server that serves the build (any port; the tests

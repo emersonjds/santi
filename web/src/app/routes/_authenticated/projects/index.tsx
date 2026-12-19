@@ -1,6 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { ProjectsPage } from '@/pages/projects/projects-page'
-import { STATE_OF, parseProjectsSearch } from '@/pages/projects/projects-search'
+import { parseProjectsSearch, STATE_OF } from '@/pages/projects/projects-search'
 import { myProjectsQuery } from '@/entities/home/home-queries'
 import { projectsInStateQuery } from '@/entities/project/project-queries'
 

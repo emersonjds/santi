@@ -3,12 +3,12 @@ import type { RenderResult } from 'vitest-browser-react'
 import type { ImportMapping, ImportPreview } from '@/shared/api/client'
 import { renderApp } from '@/test/render-app'
 import {
+  inProjects,
   OPS,
   OPS_BOARD,
-  WEB_BACKLOG,
-  inProjects,
   problem,
   routeOf,
+  WEB_BACKLOG,
 } from '@/test/stub-api'
 
 const PREVIEW = '/api/projects/WEB/imports/preview'

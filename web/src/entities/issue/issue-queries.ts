@@ -1,6 +1,6 @@
 import { type QueryClient, queryOptions } from '@tanstack/react-query'
 import { notFound } from '@tanstack/react-router'
-import { type Comment, api, dataOrThrow, hasStatus } from '@/shared/api/client'
+import { api, type Comment, dataOrThrow, hasStatus } from '@/shared/api/client'
 
 const PAGE = 200
 

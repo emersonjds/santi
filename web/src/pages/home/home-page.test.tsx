@@ -3,10 +3,10 @@ import { page, userEvent } from 'vitest/browser'
 import { renderApp } from '@/test/render-app'
 import {
   ALICE,
-  MY_OPS,
-  MY_WEB,
   homeIssue,
   inProjects,
+  MY_OPS,
+  MY_WEB,
   problem,
   routeOf,
   signedIn,

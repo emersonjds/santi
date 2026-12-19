@@ -1,0 +1,42 @@
+engine biome(1.0)
+language js(typescript, jsx)
+
+or {
+  JsxText() as $copy where {
+    $copy <: r"(?s).*[A-Za-z].*",
+    register_diagnostic(span=$copy, message="Copy comes from messages.ts through useT (D62).")
+  },
+  JsxAttribute() as $copy where {
+    $copy <: r"(?s)(?:aria-label|placeholder|title|alt|label)=[\"'].*[A-Za-z].*",
+    register_diagnostic(span=$copy, message="Copy comes from messages.ts through useT (D62).")
+  },
+  JsStringLiteralExpression() as $copy where {
+    $copy <: r"(?s).*[A-Za-z].*",
+    $copy <: or {
+      within JsxExpressionChild(expression=$copy),
+      within JsxExpressionAttributeValue(expression=$copy),
+      and { or {
+        within JsLogicalExpression(left=$copy),
+        within JsLogicalExpression(right=$copy),
+        within JsConditionalExpression(test=$copy),
+        within JsConditionalExpression(consequent=$copy),
+        within JsConditionalExpression(alternate=$copy)
+      },
+      or {
+        within JsxExpressionChild(),
+        within JsxExpressionAttributeValue()
+      } }
+    },
+    $copy <: not within JsxAttribute(name=r"(?:className|key|id|href|to|type|role|name|value|htmlFor|lang|dir|data-.+|aria-(?:hidden|controls|describedby|labelledby|current|live|haspopup|expanded))"),
+    register_diagnostic(span=$copy, message="Copy comes from messages.ts through useT (D62).")
+  },
+  JsTemplateChunkElement() as $copy where {
+    $copy <: r"(?s).*[A-Za-z].*",
+    $copy <: or {
+      within JsxExpressionChild(),
+      within JsxExpressionAttributeValue()
+    },
+    $copy <: not within JsxAttribute(name=r"(?:className|key|id|href|to|type|role|name|value|htmlFor|lang|dir|data-.+|aria-(?:hidden|controls|describedby|labelledby|current|live|haspopup|expanded))"),
+    register_diagnostic(span=$copy, message="Copy comes from messages.ts through useT (D62).")
+  }
+}

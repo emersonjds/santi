@@ -7,7 +7,7 @@ import {
   projectsQuery,
   sprintsQuery,
 } from '@/entities/project/project-queries'
-import { type BoardType, type Project, api } from '@/shared/api/client'
+import { api, type BoardType, type Project } from '@/shared/api/client'
 import { lockedButton, useReadOnly } from '@/shared/lib/read-only'
 import { toast } from '@/shared/lib/toast'
 import {

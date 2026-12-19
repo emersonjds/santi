@@ -1,9 +1,9 @@
 import { beforeEach, describe, expect, it } from 'vitest'
-import type { RenderResult } from 'vitest-browser-react'
 import { page, userEvent } from 'vitest/browser'
+import type { RenderResult } from 'vitest-browser-react'
 import type { MyItem, MyProject } from '@/shared/api/client'
 import { renderApp } from '@/test/render-app'
-import { MY_OPS, inProjects, problem, routeOf, signedIn } from '@/test/stub-api'
+import { inProjects, MY_OPS, problem, routeOf, signedIn } from '@/test/stub-api'
 
 const sidebar = (screen: RenderResult) =>
   screen.getByRole('navigation', { name: 'Projects and pages' })

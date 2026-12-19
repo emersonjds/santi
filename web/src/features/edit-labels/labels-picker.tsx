@@ -1,4 +1,4 @@
-import { Suspense, lazy, useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { Plus, X } from 'lucide-react'
 import { LabelChip } from '@/entities/issue/label-chip'
 import { LOCKED, lockedButton, useReadOnly } from '@/shared/lib/read-only'

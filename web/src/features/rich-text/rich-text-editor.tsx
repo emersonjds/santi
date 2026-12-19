@@ -6,15 +6,15 @@ import {
   useState,
 } from 'react'
 import {
+  acceptCompletion,
+  autocompletion,
   type Completion,
   type CompletionContext,
   type CompletionResult,
-  acceptCompletion,
-  autocompletion,
   completionStatus,
 } from '@codemirror/autocomplete'
 import { history, historyKeymap, standardKeymap } from '@codemirror/commands'
-import { Language, defineLanguageFacet, syntaxTree } from '@codemirror/language'
+import { defineLanguageFacet, Language, syntaxTree } from '@codemirror/language'
 import {
   Compartment,
   EditorState,
@@ -26,12 +26,12 @@ import {
   Decoration,
   type DecorationSet,
   EditorView,
+  keymap,
   MatchDecorator,
+  placeholder as placeholderText,
   ViewPlugin,
   type ViewUpdate,
   WidgetType,
-  keymap,
-  placeholder as placeholderText,
 } from '@codemirror/view'
 import type { Member } from '@/shared/api/client'
 import { avatarTone, initials, shortName } from '@/shared/lib/initials'
@@ -39,10 +39,10 @@ import { cn } from '@/shared/lib/utils'
 import { ACTIONS, applyEdit } from './editor-actions'
 import { emojiNamed, emojiStartingWith } from './emoji'
 import {
-  type Range,
   continueList,
   gfm,
   indentList,
+  type Range,
   wrapLink,
 } from './markdown-commands'
 import { MAX_RICH_TEXT, mentionToken, parseMention } from './mention'

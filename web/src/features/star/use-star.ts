@@ -1,9 +1,9 @@
 import type { InfiniteData } from '@tanstack/react-query'
 import { myIssuesQuery, myProjectsQuery } from '@/entities/home/home-queries'
 import {
+  api,
   type HomeIssue,
   type MyProject,
-  api,
   okOrThrow,
 } from '@/shared/api/client'
 import { useOptimisticWrite } from '@/shared/lib/optimistic-write'

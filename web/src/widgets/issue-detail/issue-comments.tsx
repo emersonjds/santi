@@ -1,8 +1,8 @@
 import {
   type FormEvent,
+  lazy,
   type RefObject,
   Suspense,
-  lazy,
   useEffect,
   useRef,
   useState,
@@ -31,8 +31,8 @@ import { PersonName, UserAvatar } from '@/entities/user/user-avatar'
 import {
   type Attachment,
   type Comment,
-  type Member,
   fieldMessage,
+  type Member,
 } from '@/shared/api/client'
 import { quickRepliesOn } from '@/shared/config/quick-replies'
 import { LOCKED, lockedButton, useReadOnly } from '@/shared/lib/read-only'

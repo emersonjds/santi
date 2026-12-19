@@ -20,12 +20,12 @@ import {
 } from 'lucide-react'
 import {
   type Block,
-  type Edit,
-  type Range,
   clearMarks,
+  type Edit,
   insertCodeBlock,
   insertDivider,
   insertLink,
+  type Range,
   toggleBlock,
   toggleMark,
 } from './markdown-commands'

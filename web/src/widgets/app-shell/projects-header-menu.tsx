@@ -1,9 +1,9 @@
 import { Link } from '@tanstack/react-router'
 import { Eye, FolderCog } from 'lucide-react'
 import {
+  isProjectsView,
   PROJECTS_VIEWS,
   type ProjectsView,
-  isProjectsView,
 } from '@/shared/lib/sidebar-prefs'
 import {
   DropdownMenu,

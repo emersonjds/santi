@@ -1,7 +1,7 @@
 import { useSyncExternalStore } from 'react'
 import {
-  type QueryClient,
   hashKey,
+  type QueryClient,
   useQueryClient,
 } from '@tanstack/react-query'
 import { attachmentsQuery } from '@/entities/attachment/attachments'

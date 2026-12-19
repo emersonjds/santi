@@ -1,10 +1,10 @@
 import type { InfiniteData } from '@tanstack/react-query'
 import { NOTIFICATIONS_KEY } from '@/entities/notification/notification-queries'
 import {
-  type Notification,
-  type UnreadCount,
   api,
+  type Notification,
   okOrThrow,
+  type UnreadCount,
 } from '@/shared/api/client'
 import { useOptimisticWrite } from '@/shared/lib/optimistic-write'
 

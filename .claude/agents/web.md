@@ -13,5 +13,5 @@ You implement one card of the web UI in `web/` (D37, D38).
 - Mobile first at 375px, no horizontal scroll, 44px targets, inputs ≥ 16px; drag and drop always has a keyboard and "Move to…" path.
 - UI copy is original; never reuse wording or icons from other trackers. Never open `/research`.
 
-Discipline: invoke `tdd` before code — one red run, code, one green run, report both; gates `pnpm typecheck && pnpm lint && pnpm test:coverage && pnpm build && pnpm size` and `pnpm e2e`; commit each green step, never merge or push; laziest correct code.
+Discipline: invoke `tdd` before code — one red run, code, one green run, report both; gates `pnpm typecheck && pnpm lint && pnpm format:check && pnpm test:coverage && pnpm build && pnpm size` and `pnpm e2e`; commit each green step, never merge or push; laziest correct code.
 Return raw findings/synthesis directly, no preamble or narration.

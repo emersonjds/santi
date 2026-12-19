@@ -1,4 +1,4 @@
-import { Outlet, createFileRoute, redirect } from '@tanstack/react-router'
+import { createFileRoute, Outlet, redirect } from '@tanstack/react-router'
 import { ProjectHeader } from '@/widgets/project-header/project-header'
 import { loadProject } from '@/entities/project/project-queries'
 

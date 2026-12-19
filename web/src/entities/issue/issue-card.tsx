@@ -1,4 +1,4 @@
-import { type ReactNode, memo } from 'react'
+import { memo, type ReactNode } from 'react'
 import { Link } from '@tanstack/react-router'
 import { Ban, ListTree } from 'lucide-react'
 import { AssigneeAvatar } from '@/entities/user/user-avatar'

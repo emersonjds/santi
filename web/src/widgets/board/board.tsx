@@ -1,8 +1,8 @@
 import {
-  type ReactNode,
-  Suspense,
   lazy,
   memo,
+  type ReactNode,
+  Suspense,
   useCallback,
   useState,
 } from 'react'
@@ -15,10 +15,10 @@ import { recount } from '@/entities/issue/board-cache'
 import { BoardContext } from '@/entities/issue/board-context'
 import {
   type BoardSearch,
-  countFilters,
   boardFilters,
   boardQuery,
   boardSettingsQuery,
+  countFilters,
 } from '@/entities/issue/board-query'
 import { CARD_LIST, EmptySlot, IssueCard } from '@/entities/issue/issue-card'
 import { useUpdateIssue } from '@/entities/issue/issue-mutations'
@@ -33,7 +33,7 @@ import type {
   Card,
   Sprint,
 } from '@/shared/api/client'
-import { HeldEditors, createHeldEditors } from '@/shared/lib/held-editor'
+import { createHeldEditors, HeldEditors } from '@/shared/lib/held-editor'
 import { useIsMobile } from '@/shared/lib/use-mobile'
 import { ColumnPicker, ColumnShell } from './board-column'
 import { BoardSkeleton, NoSprint, SprintStrip } from './board-states'

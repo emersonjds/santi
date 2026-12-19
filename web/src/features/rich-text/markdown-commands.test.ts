@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest'
 import {
-  type Edit,
-  type Range,
   clearMarks,
   continueList,
+  type Edit,
   indentList,
   insertCodeBlock,
   insertDivider,
   insertLink,
+  type Range,
   setHeading,
   toggleBlock,
   toggleMark,

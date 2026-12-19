@@ -1,16 +1,16 @@
 import { beforeEach, describe, expect, it } from 'vitest'
-import type { RenderResult } from 'vitest-browser-react'
 import { page, userEvent } from 'vitest/browser'
+import type { RenderResult } from 'vitest-browser-react'
 import type { Card } from '@/shared/api/client'
 import { renderApp } from '@/test/render-app'
 import {
-  WEB_BOARD,
-  WEB_PEOPLE,
-  WEB_SETTINGS,
   inProjects,
   issue,
   problem,
   routeOf,
+  WEB_BOARD,
+  WEB_PEOPLE,
+  WEB_SETTINGS,
 } from '@/test/stub-api'
 
 const MOVE = 'POST /api/projects/WEB/issues/1/move'

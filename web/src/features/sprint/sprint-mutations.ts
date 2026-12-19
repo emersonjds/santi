@@ -3,12 +3,12 @@ import { backlogKey } from '@/entities/issue/backlog-query'
 import { boardsKey } from '@/entities/issue/board-query'
 import { sprintsQuery } from '@/entities/project/project-queries'
 import {
+  api,
   type CompleteSprint,
   type CreateSprint,
-  type UpdateSprint,
-  api,
   dataOrThrow,
   okOrThrow,
+  type UpdateSprint,
 } from '@/shared/api/client'
 
 type Of<Body> = Body & { id: number }

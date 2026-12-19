@@ -1,21 +1,21 @@
 import { useQueryClient } from '@tanstack/react-query'
 import { peopleQuery } from '@/entities/project/project-queries'
 import {
+  api,
   type Backlog,
   type BoardSettings,
   type BoardView,
   type Card,
+  dataOrThrow,
   type Issue,
   type UpdateIssue,
-  api,
-  dataOrThrow,
 } from '@/shared/api/client'
 import { useOptimisticWrite } from '@/shared/lib/optimistic-write'
 import {
   type EpicChange,
-  type RowMove,
   moveRow,
   patchRow,
+  type RowMove,
   setEpic,
 } from './backlog-cache'
 import { backlogKey } from './backlog-query'

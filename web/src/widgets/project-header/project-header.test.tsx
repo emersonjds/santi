@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest'
 import { renderApp } from '@/test/render-app'
-import { OPS, WEB, inProjects, problem, routeOf } from '@/test/stub-api'
+import { inProjects, OPS, problem, routeOf, WEB } from '@/test/stub-api'
 
 const INVITE = {
   token: 'tok123',

@@ -1,4 +1,4 @@
-import { type ReactNode, memo, use } from 'react'
+import { memo, type ReactNode, use } from 'react'
 import { preloadMarkdownView } from './load-markdown-view'
 import type { MarkdownViewProps } from './markdown-view'
 

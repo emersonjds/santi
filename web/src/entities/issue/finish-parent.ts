@@ -1,9 +1,9 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query'
 import {
-  type BoardSettings,
-  type Issue,
   api,
+  type BoardSettings,
   dataOrThrow,
+  type Issue,
 } from '@/shared/api/client'
 import { toast } from '@/shared/lib/toast'
 import { backlogKey } from './backlog-query'

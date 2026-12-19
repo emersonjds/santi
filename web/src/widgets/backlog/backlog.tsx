@@ -1,7 +1,7 @@
 import {
+  lazy,
   type ReactNode,
   Suspense,
-  lazy,
   useCallback,
   useMemo,
   useState,
@@ -18,9 +18,9 @@ import { backlogQuery } from '@/entities/issue/backlog-query'
 import { BacklogContext } from '@/entities/issue/board-context'
 import {
   type BoardSearch,
-  countFilters,
   boardFilters,
   boardSettingsQuery,
+  countFilters,
 } from '@/entities/issue/board-query'
 import { useUpdateRow } from '@/entities/issue/issue-mutations'
 import { type Status, statusesById } from '@/entities/issue/statuses'
@@ -28,12 +28,12 @@ import { ImportHint } from '@/entities/project/import-hint'
 import { useProjectWritable } from '@/entities/project/writable'
 import { WriteLock } from '@/entities/project/write-lock'
 import type {
-  Backlog as BacklogView,
   BacklogSection,
+  Backlog as BacklogView,
   Card,
   Sprint,
 } from '@/shared/api/client'
-import { HeldEditors, createHeldEditors } from '@/shared/lib/held-editor'
+import { createHeldEditors, HeldEditors } from '@/shared/lib/held-editor'
 import { useIsMobile } from '@/shared/lib/use-mobile'
 import { Button } from '@/shared/ui/button'
 import { Skeleton } from '@/shared/ui/skeleton'

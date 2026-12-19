@@ -1,4 +1,4 @@
-import { type Page, expect, test } from './fixtures'
+import { expect, type Page, test } from './fixtures'
 
 const PASSWORD = 'correct horse battery'
 const HEADLINE = 'Agile planning that keeps up with your team.'

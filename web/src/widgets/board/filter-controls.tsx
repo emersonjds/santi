@@ -1,4 +1,4 @@
-import { type ReactNode, Suspense, lazy, useEffect, useState } from 'react'
+import { lazy, type ReactNode, Suspense, useEffect, useState } from 'react'
 import { useQuery, useSuspenseQuery } from '@tanstack/react-query'
 import { Link, useNavigate } from '@tanstack/react-router'
 import {
@@ -7,7 +7,7 @@ import {
   labelsQuery,
 } from '@/entities/issue/board-query'
 import { LabelChip } from '@/entities/issue/label-chip'
-import { TYPE_LABEL, isIssueType } from '@/entities/issue/labels'
+import { isIssueType, TYPE_LABEL } from '@/entities/issue/labels'
 import { membersQuery } from '@/entities/project/project-queries'
 import { sessionQuery } from '@/entities/session/session-query'
 import { UnassignedAvatar, UserAvatar } from '@/entities/user/user-avatar'

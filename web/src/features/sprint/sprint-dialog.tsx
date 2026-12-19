@@ -54,10 +54,10 @@ import {
 } from './sprint-mutations'
 import {
   CUSTOM,
-  PRESETS,
   customLength,
   fromInputs,
   nowToTheMinute,
+  PRESETS,
   sprintWindow,
 } from './sprint-window'
 

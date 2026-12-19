@@ -1,14 +1,14 @@
 import { beforeEach, describe, expect, it } from 'vitest'
-import type { RenderResult } from 'vitest-browser-react'
 import { page, userEvent } from 'vitest/browser'
+import type { RenderResult } from 'vitest-browser-react'
 import type { Backlog } from '@/shared/api/client'
 import { renderApp } from '@/test/render-app'
 import {
-  WEB_BACKLOG,
   inProjects,
   issue,
   problem,
   routeOf,
+  WEB_BACKLOG,
 } from '@/test/stub-api'
 
 const PANEL = '/p/WEB/backlog?panel=epics'

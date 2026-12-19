@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { WEB_BACKLOG, card } from '@/test/stub-api'
+import { card, WEB_BACKLOG } from '@/test/stub-api'
 import {
   insertRow,
   moveRow,

@@ -1,9 +1,9 @@
 import {
   type FormEvent,
+  lazy,
   type MouseEvent,
   type ReactNode,
   Suspense,
-  lazy,
   useState,
 } from 'react'
 import { useQuery } from '@tanstack/react-query'
@@ -25,7 +25,7 @@ import { membersQuery, projectQuery } from '@/entities/project/project-queries'
 import { ARCHIVED_NOTE, useProjectWritable } from '@/entities/project/writable'
 import { WriteLock } from '@/entities/project/write-lock'
 import { sessionQuery } from '@/entities/session/session-query'
-import { type Issue, type Member, fieldMessage } from '@/shared/api/client'
+import { fieldMessage, type Issue, type Member } from '@/shared/api/client'
 import { useReadOnly } from '@/shared/lib/read-only'
 import { toast } from '@/shared/lib/toast'
 import { Button } from '@/shared/ui/button'

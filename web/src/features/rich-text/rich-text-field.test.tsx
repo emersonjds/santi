@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { render } from 'vitest-browser-react'
 import { userEvent } from 'vitest/browser'
+import { render } from 'vitest-browser-react'
 import { MEMBERS } from '@/test/stub-api'
 import { MAX_RICH_TEXT } from './mention'
 import { RichTextField } from './rich-text-field'
