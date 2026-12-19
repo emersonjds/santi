@@ -4,16 +4,16 @@ import { Link } from '@tanstack/react-router'
 import { Loader2, Plus, X } from 'lucide-react'
 import { PriorityGlyph, TypeGlyph } from '@/entities/issue/issue-glyphs'
 import {
-  RELATIONS,
   linkCandidatesQuery,
   linksQuery,
   projectOf,
+  RELATIONS,
   useCreateLink,
   useRemoveLink,
 } from '@/entities/issue/issue-links'
 import { StatusPill } from '@/entities/issue/status-pill'
 import { AssigneeAvatar } from '@/entities/user/user-avatar'
-import { type IssueLink, type Relation, hasStatus } from '@/shared/api/client'
+import { hasStatus, type IssueLink, type Relation } from '@/shared/api/client'
 import { useDebouncedValue } from '@/shared/lib/use-debounced-value'
 import { Button } from '@/shared/ui/button'
 import {

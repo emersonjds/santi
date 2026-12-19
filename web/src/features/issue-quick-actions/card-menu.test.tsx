@@ -1,15 +1,15 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest'
-import type { RenderResult } from 'vitest-browser-react'
 import { page, userEvent } from 'vitest/browser'
+import type { RenderResult } from 'vitest-browser-react'
 import { renderApp } from '@/test/render-app'
 import {
-  WEB,
-  WEB_BOARD,
-  WEB_COMMENTS,
   inProjects,
   issue,
   problem,
   routeOf,
+  WEB,
+  WEB_BOARD,
+  WEB_COMMENTS,
 } from '@/test/stub-api'
 
 const PATCH = 'PATCH /api/projects/WEB/issues/1'

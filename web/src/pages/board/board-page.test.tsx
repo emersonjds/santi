@@ -2,12 +2,12 @@ import { beforeEach, describe, expect, it } from 'vitest'
 import { page, userEvent } from 'vitest/browser'
 import { renderApp } from '@/test/render-app'
 import {
+  inProjects,
   OPS,
   OPS_BOARD,
   OPS_SETTINGS,
-  WEB_BOARD,
-  inProjects,
   routeOf,
+  WEB_BOARD,
 } from '@/test/stub-api'
 
 describe('board page', () => {

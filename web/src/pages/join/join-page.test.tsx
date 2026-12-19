@@ -3,12 +3,12 @@ import { userEvent } from 'vitest/browser'
 import { renderApp } from '@/test/render-app'
 import {
   ALICE,
-  MEMBERS,
-  WEB,
   anonymous,
   inProjects,
+  MEMBERS,
   problem,
   routeOf,
+  WEB,
 } from '@/test/stub-api'
 
 const PREVIEW = {

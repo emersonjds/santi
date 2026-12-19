@@ -3,12 +3,12 @@ import { page } from 'vitest/browser'
 import type { Card } from '@/shared/api/client'
 import { renderApp } from '@/test/render-app'
 import {
-  WEB_BOARD,
-  WEB_PEOPLE,
   card,
   inProjects,
   problem,
   routeOf,
+  WEB_BOARD,
+  WEB_PEOPLE,
 } from '@/test/stub-api'
 
 const PEOPLE = 'GET /api/projects/WEB/people'

@@ -3,12 +3,12 @@ import { page, userEvent } from 'vitest/browser'
 import { issueQuery } from '@/entities/issue/issue-queries'
 import { renderApp } from '@/test/render-app'
 import {
-  WEB,
-  WEB_BACKLOG,
-  WEB_ISSUE,
   inProjects,
   problem,
   routeOf,
+  WEB,
+  WEB_BACKLOG,
+  WEB_ISSUE,
 } from '@/test/stub-api'
 
 const DELETE_7 = 'DELETE /api/projects/WEB/issues/7'

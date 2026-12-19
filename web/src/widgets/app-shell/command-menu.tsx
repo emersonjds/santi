@@ -1,4 +1,4 @@
-import { Suspense, lazy, useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { type NavigateOptions, useNavigate } from '@tanstack/react-router'
 import { Search } from 'lucide-react'
 import { Button } from '@/shared/ui/button'

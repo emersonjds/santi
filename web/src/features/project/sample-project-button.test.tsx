@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { renderApp } from '@/test/render-app'
-import { WEB, inProjects, problem, routeOf, signedIn } from '@/test/stub-api'
+import { inProjects, problem, routeOf, signedIn, WEB } from '@/test/stub-api'
 
 const sample = () => ({
   'GET /api/projects': { status: 200, body: [] },

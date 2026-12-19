@@ -1,4 +1,4 @@
-import { type ReactNode, Suspense, lazy, useState } from 'react'
+import { lazy, type ReactNode, Suspense, useState } from 'react'
 import { type BoardSearch, countFilters } from '@/entities/issue/board-query'
 import {
   AssigneeToggles,
@@ -7,8 +7,8 @@ import {
   LabelFilter,
   OnlyMineToggle,
   RecentToggle,
-  TOGGLE,
   TextFilter,
+  TOGGLE,
   TypeFilter,
 } from './filter-controls'
 

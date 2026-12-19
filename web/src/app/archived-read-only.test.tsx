@@ -2,12 +2,12 @@ import { beforeEach, describe, expect, it } from 'vitest'
 import { type Locator, page, userEvent } from 'vitest/browser'
 import { renderApp } from '@/test/render-app'
 import {
+  inProjects,
   OPS,
   OPS_BOARD,
-  WEB,
-  inProjects,
   routeOf,
   type stubApi,
+  WEB,
 } from '@/test/stub-api'
 
 const NOTE = 'archived-note'

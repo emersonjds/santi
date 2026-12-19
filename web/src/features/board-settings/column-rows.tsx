@@ -20,7 +20,7 @@ import { CommitInput } from '@/shared/ui/commit-input'
 import { Input } from '@/shared/ui/input'
 import { NativeSelect } from '@/shared/ui/native-select'
 import { COLUMN, STATUS, useHeld } from './drag-kinds'
-import { type Column, type OnEdit, isPending } from './settings-edits'
+import { type Column, isPending, type OnEdit } from './settings-edits'
 import { ICON, StatusZone } from './status-rows'
 
 type RowProps = {

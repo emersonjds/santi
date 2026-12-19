@@ -5,8 +5,8 @@ import { StatusPill } from '@/entities/issue/status-pill'
 import {
   CATEGORY,
   type Category,
-  type Status,
   isCategory,
+  type Status,
 } from '@/entities/issue/statuses'
 import { useReadOnly } from '@/shared/lib/read-only'
 import { cn } from '@/shared/lib/utils'
@@ -14,8 +14,8 @@ import { Button } from '@/shared/ui/button'
 import { CommitInput } from '@/shared/ui/commit-input'
 import { Input } from '@/shared/ui/input'
 import { NativeSelect } from '@/shared/ui/native-select'
-import { COLUMN, STATUS, ZONE, useHeld } from './drag-kinds'
-import { type Column, type OnEdit, isPending } from './settings-edits'
+import { COLUMN, STATUS, useHeld, ZONE } from './drag-kinds'
+import { type Column, isPending, type OnEdit } from './settings-edits'
 
 export const ICON = 'size-11 md:size-9'
 

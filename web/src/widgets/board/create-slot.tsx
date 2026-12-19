@@ -1,4 +1,4 @@
-import { Suspense, lazy } from 'react'
+import { lazy, Suspense } from 'react'
 import { Plus } from 'lucide-react'
 import { ARCHIVED_NOTE, useProjectWritable } from '@/entities/project/writable'
 import { lockedButton } from '@/shared/lib/read-only'

@@ -1,15 +1,15 @@
 import { beforeEach, describe, expect, it } from 'vitest'
-import type { RenderResult } from 'vitest-browser-react'
 import { page, userEvent } from 'vitest/browser'
+import type { RenderResult } from 'vitest-browser-react'
 import type { Card, IssueLink, Relation } from '@/shared/api/client'
 import { renderApp } from '@/test/render-app'
 import {
-  WEB,
-  WEB_BACKLOG,
-  WEB_BOARD,
   inProjects,
   problem,
   routeOf,
+  WEB,
+  WEB_BACKLOG,
+  WEB_BOARD,
 } from '@/test/stub-api'
 
 const LINKS = 'GET /api/projects/WEB/issues/1/links'

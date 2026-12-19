@@ -1,4 +1,4 @@
-import { Suspense, lazy, useRef, useState } from 'react'
+import { lazy, Suspense, useRef, useState } from 'react'
 import { useMutation, useQueryClient } from '@tanstack/react-query'
 import { ChevronsUpDown, Loader2 } from 'lucide-react'
 import { sessionQuery } from '@/entities/session/session-query'

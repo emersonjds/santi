@@ -4,12 +4,12 @@ import type { Backlog, BacklogSection } from '@/shared/api/client'
 import { renderApp } from '@/test/render-app'
 import {
   ALICE,
-  WEB_BACKLOG,
   card,
   inProjects,
   issue,
   problem,
   routeOf,
+  WEB_BACKLOG,
 } from '@/test/stub-api'
 
 const [ACTIVE, PLANNED, EMPTY, NO_SPRINT] = WEB_BACKLOG.sections

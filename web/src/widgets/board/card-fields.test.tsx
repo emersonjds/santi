@@ -2,7 +2,7 @@ import { beforeEach, describe, expect, it } from 'vitest'
 import { type Locator, page, userEvent } from 'vitest/browser'
 import { issueQuery } from '@/entities/issue/issue-queries'
 import { renderApp } from '@/test/render-app'
-import { WEB, inProjects, problem, routeOf } from '@/test/stub-api'
+import { inProjects, problem, routeOf, WEB } from '@/test/stub-api'
 
 const PATCH_1 = 'PATCH /api/projects/WEB/issues/1'
 const PATCH_2 = 'PATCH /api/projects/WEB/issues/2'

@@ -1,4 +1,4 @@
-import { Suspense, lazy, useRef, useState } from 'react'
+import { lazy, Suspense, useRef, useState } from 'react'
 import { useNavigate, useParams } from '@tanstack/react-router'
 import { useT } from '@/shared/i18n/i18n'
 import { issueLinks, useShortcuts } from '@/shared/lib/shortcuts'

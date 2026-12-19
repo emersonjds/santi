@@ -1,4 +1,4 @@
-import { type ReactNode, memo, useMemo } from 'react'
+import { memo, type ReactNode, useMemo } from 'react'
 import Markdown, { type Components, defaultUrlTransform } from 'react-markdown'
 import remarkBreaks from 'remark-breaks'
 import remarkGfm from 'remark-gfm'

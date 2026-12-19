@@ -1,4 +1,4 @@
-import { type ReactNode, Suspense, lazy } from 'react'
+import { lazy, type ReactNode, Suspense } from 'react'
 
 /** D39: lists over 200 rows are virtualized. */
 const VIRTUAL_AFTER = 200

@@ -2,9 +2,9 @@ import { use, useEffect, useState } from 'react'
 import { useQuery, useSuspenseQuery } from '@tanstack/react-query'
 import {
   ArrowRightLeft,
+  ChevronsUp,
   Copy,
   Ellipsis,
-  ChevronsUp,
   Trash2,
   UserCheck,
   UserPlus,
@@ -13,7 +13,7 @@ import { planMove, statusMove } from '@/entities/issue/board-cache'
 import { BoardContext } from '@/entities/issue/board-context'
 import { boardSettingsQuery } from '@/entities/issue/board-query'
 import { useMoveIssue, useUpdateIssue } from '@/entities/issue/issue-mutations'
-import { PRIORITY_LABEL, isPriority } from '@/entities/issue/labels'
+import { isPriority, PRIORITY_LABEL } from '@/entities/issue/labels'
 import { mayDelete } from '@/entities/issue/may-delete'
 import { statusesOf } from '@/entities/issue/statuses'
 import { membersQuery, projectQuery } from '@/entities/project/project-queries'

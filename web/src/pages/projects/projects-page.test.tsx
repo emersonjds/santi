@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { userEvent } from 'vitest/browser'
 import type { Project } from '@/shared/api/client'
 import { renderApp } from '@/test/render-app'
-import { MY_OPS, MY_WEB, inProjects, routeOf, signedIn } from '@/test/stub-api'
+import { inProjects, MY_OPS, MY_WEB, routeOf, signedIn } from '@/test/stub-api'
 
 const HOUR = 3_600_000
 const DAY = 24 * HOUR

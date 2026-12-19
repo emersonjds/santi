@@ -1,4 +1,4 @@
-import { Suspense, lazy, useRef, useState } from 'react'
+import { lazy, Suspense, useRef, useState } from 'react'
 import { Button } from '@/shared/ui/button'
 import type { RevokeInviteProps } from './revoke-invite-dialog'
 

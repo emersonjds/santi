@@ -1,4 +1,4 @@
-import { Suspense, lazy } from 'react'
+import { lazy, Suspense } from 'react'
 import { useNavigate, useRouter } from '@tanstack/react-router'
 import { preloadMarkdownView } from '@/features/rich-text/load-markdown-view'
 import { preloadIssueSections } from './load-issue-sections'

@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { userEvent } from 'vitest/browser'
 import type { InviteInfo } from '@/shared/api/client'
 import { renderApp } from '@/test/render-app'
-import { MEMBERS, WEB, inProjects, problem, routeOf } from '@/test/stub-api'
+import { inProjects, MEMBERS, problem, routeOf, WEB } from '@/test/stub-api'
 
 const BOB = MEMBERS[1]
 const ADMINS = MEMBERS.map((member) => ({ ...member, role: 'admin' }))

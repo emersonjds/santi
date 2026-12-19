@@ -5,18 +5,18 @@ import { zodResolver } from '@hookform/resolvers/zod'
 import { useQueryClient, useSuspenseQuery } from '@tanstack/react-query'
 import { Loader2 } from 'lucide-react'
 import { boardSettingsQuery } from '@/entities/issue/board-query'
-import { TYPE_LABEL, issueCount } from '@/entities/issue/labels'
+import { issueCount, TYPE_LABEL } from '@/entities/issue/labels'
 import { CATEGORY } from '@/entities/issue/statuses'
 import { IMPORT_SOURCE_LABEL } from '@/entities/project/labels'
 import { membersQuery } from '@/entities/project/project-queries'
 import {
+  api,
+  formData,
   type ImportMapping,
   type ImportPreview,
   type ImportResult,
   type IssueType,
   type SprintAction,
-  api,
-  formData,
 } from '@/shared/api/client'
 import { LongRows } from '@/shared/lib/long-rows'
 import { Button } from '@/shared/ui/button'

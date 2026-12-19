@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
-import { render } from 'vitest-browser-react'
 import { page, userEvent } from 'vitest/browser'
+import { render } from 'vitest-browser-react'
 import type { Member } from '@/shared/api/client'
 import { MAX_RICH_TEXT } from './mention'
 import { RichTextEditor, type RichTextEditorProps } from './rich-text-editor'

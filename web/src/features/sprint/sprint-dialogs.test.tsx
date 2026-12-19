@@ -1,16 +1,16 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import type { RenderResult } from 'vitest-browser-react'
 import { type Locator, page, userEvent } from 'vitest/browser'
+import type { RenderResult } from 'vitest-browser-react'
 import type { Backlog } from '@/shared/api/client'
 import { renderApp } from '@/test/render-app'
 import {
   ALICE,
-  WEB_BACKLOG,
-  WEB_BOARD,
   card,
   inProjects,
   problem,
   routeOf,
+  WEB_BACKLOG,
+  WEB_BOARD,
 } from '@/test/stub-api'
 
 const [ACTIVE, PLANNED, EMPTY, NO_SPRINT] = WEB_BACKLOG.sections

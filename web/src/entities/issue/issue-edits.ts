@@ -2,17 +2,17 @@ import { useMutation, useQueryClient } from '@tanstack/react-query'
 import { attachmentsQuery } from '@/entities/attachment/attachments'
 import { peopleQuery } from '@/entities/project/project-queries'
 import {
+  api,
   type Backlog,
   type BoardSettings,
   type BoardView,
   type Card,
   type Comment,
   type CreateIssue,
-  type Issue,
-  type UpdateIssue,
-  api,
   dataOrThrow,
+  type Issue,
   okOrThrow,
+  type UpdateIssue,
 } from '@/shared/api/client'
 import { useOptimisticWrite } from '@/shared/lib/optimistic-write'
 import { toast } from '@/shared/lib/toast'

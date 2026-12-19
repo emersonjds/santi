@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest'
 import { zoneName } from '@/shared/lib/sprint-dates'
 import {
-  PRESETS,
   customLength,
   fromInputs,
+  PRESETS,
   sprintWindow,
 } from './sprint-window'
 

@@ -2,8 +2,8 @@ import { backlogKey } from '@/entities/issue/backlog-query'
 import { boardSettingsQuery, boardsKey } from '@/entities/issue/board-query'
 import type { Category, Status } from '@/entities/issue/statuses'
 import {
-  type BoardSettings,
   api,
+  type BoardSettings,
   dataOrThrow,
   okOrThrow,
 } from '@/shared/api/client'

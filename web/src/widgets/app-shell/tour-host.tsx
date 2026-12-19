@@ -1,8 +1,8 @@
 import {
   Component,
+  lazy,
   type ReactNode,
   Suspense,
-  lazy,
   useEffect,
   useState,
 } from 'react'

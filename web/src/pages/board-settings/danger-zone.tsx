@@ -1,10 +1,10 @@
 import type { ReactNode } from 'react'
 import { useQuery, useSuspenseQuery } from '@tanstack/react-query'
+import { LeaveProjectButton } from '@/features/project/member-controls'
 import {
   ArchiveProjectButton,
   TrashProjectButton,
 } from '@/features/project-lifecycle/lifecycle-dialogs'
-import { LeaveProjectButton } from '@/features/project/member-controls'
 import { LAST_ADMIN, leaveRules } from '@/entities/project/leave-rules'
 import { membersQuery } from '@/entities/project/project-queries'
 import { sessionQuery } from '@/entities/session/session-query'

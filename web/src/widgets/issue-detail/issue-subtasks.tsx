@@ -16,8 +16,8 @@ import { subtasksQuery } from '@/entities/issue/issue-queries'
 import { CATEGORY, statusesById } from '@/entities/issue/statuses'
 import {
   type BoardSettings,
-  type Issue,
   fieldMessage,
+  type Issue,
 } from '@/shared/api/client'
 import { cn } from '@/shared/lib/utils'
 import { Button } from '@/shared/ui/button'

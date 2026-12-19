@@ -1,4 +1,4 @@
-import { Suspense, lazy, useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { Link, useParams } from '@tanstack/react-router'
 import { SantiMark } from '@/shared/ui/santi-mark'
 import { SidebarTrigger } from '@/shared/ui/sidebar'

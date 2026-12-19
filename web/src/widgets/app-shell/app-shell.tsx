@@ -1,4 +1,4 @@
-import { type ReactNode, Suspense, lazy, useEffect } from 'react'
+import { lazy, type ReactNode, Suspense, useEffect } from 'react'
 import { useRouteContext } from '@tanstack/react-router'
 import { switchLanguage, useT } from '@/shared/i18n/i18n'
 import { applyTheme } from '@/shared/lib/theme'

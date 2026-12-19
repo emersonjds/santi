@@ -1,4 +1,4 @@
-import { Suspense, lazy, useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { Link } from '@tanstack/react-router'
 import { Clock, House, Plus, Star } from 'lucide-react'
@@ -11,8 +11,8 @@ import { useT } from '@/shared/i18n/i18n'
 import { FEEDBACK_URL } from '@/shared/lib/links'
 import {
   type ProjectsView,
-  storeProjectsView,
   storedProjectsView,
+  storeProjectsView,
 } from '@/shared/lib/sidebar-prefs'
 import {
   Sidebar,

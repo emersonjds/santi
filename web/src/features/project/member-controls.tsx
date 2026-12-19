@@ -1,10 +1,10 @@
-import { Suspense, lazy, useRef, useState } from 'react'
+import { lazy, Suspense, useRef, useState } from 'react'
 import { ROLE_LABEL } from '@/entities/project/labels'
 import {
-  type Member,
-  type MemberRole,
   api,
   dataOrThrow,
+  type Member,
+  type MemberRole,
 } from '@/shared/api/client'
 import { Button } from '@/shared/ui/button'
 import { NativeSelect } from '@/shared/ui/native-select'
