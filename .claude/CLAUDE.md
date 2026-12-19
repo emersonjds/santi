@@ -32,7 +32,7 @@ Design: `docs/specs/2026-10-15-santi-v1-design.md`. Plans: `docs/plans/`.
 
 - `crates/santi-types`: shared DTOs. `crates/santi-server`: axum + sqlx, vertical slices (`domain.rs` pure rules, `repo.rs` sqlx, `service.rs` use cases taking `&Member`, `handler.rs` JSON API); it also serves the SPA build from `SANTI_WEB_DIR` (default `web/dist`) at `/`. `crates/santi-cli`: `santi` binary and `santi mcp`.
 - `web/`: React SPA on shadcn-admin (D37), FSD in `web/src` (`app → pages → widgets → features → entities → shared`), calls `/api/*` only through `openapi-fetch`. Self-contained for a later split (D38): never import across `web/` and `crates/`; the contract is the committed `web/openapi.json`.
-- Web commands (pnpm, from `web/`): `pnpm dev` (Vite on 5173, proxies `/api` to the server on 8080), `pnpm gen:api` (types from `openapi.json`), `pnpm typecheck`, `pnpm lint`, `pnpm test:coverage` (> 90% on 4 metrics), `pnpm e2e` (Playwright), `pnpm build` (`web/dist`, served via `SANTI_WEB_DIR`), `pnpm size` (≤ 170 KB initial JS per route, D39).
+- Web commands (pnpm, from `web/`): `pnpm dev` (Vite on 5173, proxies `/api` to the server on 8080), `pnpm gen:api` (types from `openapi.json`), `pnpm typecheck`, `pnpm lint` (Biome lint plus the `biome.json` test), `pnpm format` / `pnpm format:check` (Biome formatter, import order, Tailwind class order), `pnpm test:coverage` (> 90% on 4 metrics), `pnpm e2e` (Playwright), `pnpm build` (`web/dist`, served via `SANTI_WEB_DIR`), `pnpm size` (≤ 170 KB initial JS per route, D39).
 - Product and architecture decisions, with votes and winners: `docs/specs/decisions.md`. Read it before planning or coding.
 - `main.rs` files hold wiring only; they are excluded from coverage.
 
