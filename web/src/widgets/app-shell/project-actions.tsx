@@ -10,11 +10,11 @@ import {
   Trash2,
   UserPlus,
 } from 'lucide-react'
+import { LeaveProjectButton } from '@/features/project/member-controls'
 import {
   ArchiveProjectButton,
   TrashProjectButton,
 } from '@/features/project-lifecycle/lifecycle-dialogs'
-import { LeaveProjectButton } from '@/features/project/member-controls'
 import { useStarProject } from '@/features/star/use-star'
 import { BOARD_TYPE_LABEL } from '@/entities/project/labels'
 import {

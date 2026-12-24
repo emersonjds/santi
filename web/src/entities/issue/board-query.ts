@@ -1,5 +1,5 @@
 import { queryOptions } from '@tanstack/react-query'
-import { type IssueType, api, dataOrThrow } from '@/shared/api/client'
+import { api, dataOrThrow, type IssueType } from '@/shared/api/client'
 import { isIssueType } from './labels'
 
 /** The board URL (D18): quick filters, the column shown at 375px, and the issue open over it (IA §6). */

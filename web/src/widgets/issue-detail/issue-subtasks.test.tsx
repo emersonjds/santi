@@ -1,9 +1,9 @@
 import { beforeEach, describe, expect, it } from 'vitest'
-import type { RenderResult } from 'vitest-browser-react'
 import { page } from 'vitest/browser'
+import type { RenderResult } from 'vitest-browser-react'
 import type { Issue } from '@/shared/api/client'
 import { renderApp } from '@/test/render-app'
-import { WEB, inProjects, issue, problem, routeOf } from '@/test/stub-api'
+import { inProjects, issue, problem, routeOf, WEB } from '@/test/stub-api'
 
 const MOVE_3 = 'POST /api/projects/WEB/issues/3/move'
 const PATCH_3 = 'PATCH /api/projects/WEB/issues/3'

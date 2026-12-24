@@ -1,16 +1,16 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest'
-import type { RenderResult } from 'vitest-browser-react'
 import { page, userEvent } from 'vitest/browser'
+import type { RenderResult } from 'vitest-browser-react'
 import { fakeXhr } from '@/test/fake-xhr'
 import { renderApp } from '@/test/render-app'
 import {
-  OPS_BOARD,
-  WEB_BOARD,
   card,
   inProjects,
   issue,
+  OPS_BOARD,
   problem,
   routeOf,
+  WEB_BOARD,
 } from '@/test/stub-api'
 
 const CREATE_WEB = 'POST /api/projects/WEB/issues'

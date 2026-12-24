@@ -1,4 +1,4 @@
-import { type Locator, type Page, expect, test } from './fixtures'
+import { expect, type Locator, type Page, test } from './fixtures'
 
 const PASSWORD = 'correct horse battery'
 

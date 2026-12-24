@@ -1,19 +1,19 @@
 import Markdown from 'react-markdown'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import type { RenderResult } from 'vitest-browser-react'
 import { page, userEvent } from 'vitest/browser'
+import type { RenderResult } from 'vitest-browser-react'
 import type { Comment } from '@/shared/api/client'
 import { renderApp } from '@/test/render-app'
 import {
   ALICE,
+  inProjects,
+  issue,
   MEMBERS,
+  problem,
+  routeOf,
   WEB,
   WEB_COMMENTS,
   WEB_ISSUE,
-  inProjects,
-  issue,
-  problem,
-  routeOf,
 } from '@/test/stub-api'
 
 vi.mock('react-markdown', { spy: true })

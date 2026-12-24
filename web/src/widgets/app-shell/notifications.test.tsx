@@ -1,7 +1,7 @@
 import { focusManager } from '@tanstack/react-query'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import type { RenderResult } from 'vitest-browser-react'
 import { page, userEvent } from 'vitest/browser'
+import type { RenderResult } from 'vitest-browser-react'
 import type { Notification } from '@/shared/api/client'
 import { renderApp } from '@/test/render-app'
 import {

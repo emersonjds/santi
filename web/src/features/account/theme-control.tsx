@@ -3,7 +3,7 @@ import { useMutation, useQueryClient } from '@tanstack/react-query'
 import { sessionQuery } from '@/entities/session/session-query'
 import { api, dataOrThrow } from '@/shared/api/client'
 import { useT } from '@/shared/i18n/i18n'
-import { type Theme, applyTheme } from '@/shared/lib/theme'
+import { applyTheme, type Theme } from '@/shared/lib/theme'
 import { cn } from '@/shared/lib/utils'
 import { messages } from './messages'
 

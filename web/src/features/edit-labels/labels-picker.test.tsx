@@ -1,8 +1,8 @@
 import { beforeEach, describe, expect, it } from 'vitest'
-import type { RenderResult } from 'vitest-browser-react'
 import { page, userEvent } from 'vitest/browser'
+import type { RenderResult } from 'vitest-browser-react'
 import { renderApp } from '@/test/render-app'
-import { WEB_ISSUE, inProjects, problem, routeOf } from '@/test/stub-api'
+import { inProjects, problem, routeOf, WEB_ISSUE } from '@/test/stub-api'
 
 const PATCH = 'PATCH /api/projects/WEB/issues/1'
 const pending = { status: 200, body: {}, until: new Promise(() => {}) }

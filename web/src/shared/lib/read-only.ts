@@ -1,4 +1,4 @@
-import { type MouseEvent, createContext, use } from 'react'
+import { createContext, type MouseEvent, use } from 'react'
 
 /** SAN-70 Q3: inside, write controls stay focusable but inert; the value is the id of the text saying why. */
 export const ReadOnly = createContext<string | undefined>(undefined)

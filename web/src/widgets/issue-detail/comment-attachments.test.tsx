@@ -1,15 +1,15 @@
 import { beforeEach, describe, expect, it } from 'vitest'
-import type { RenderResult } from 'vitest-browser-react'
 import { page, userEvent } from 'vitest/browser'
+import type { RenderResult } from 'vitest-browser-react'
 import type { Attachment, Comment } from '@/shared/api/client'
 import { fakeXhr } from '@/test/fake-xhr'
 import { renderApp } from '@/test/render-app'
 import {
-  WEB,
-  WEB_COMMENTS,
   inProjects,
   problem,
   routeOf,
+  WEB,
+  WEB_COMMENTS,
 } from '@/test/stub-api'
 
 const LIST = 'GET /api/projects/WEB/issues/1/attachments'

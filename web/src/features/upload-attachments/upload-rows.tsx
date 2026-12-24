@@ -1,7 +1,7 @@
 import { fileSize } from '@/entities/attachment/attachments'
 import { ReadOnly } from '@/shared/lib/read-only'
 import { Button } from '@/shared/ui/button'
-import { type UploadQueue, refusalOf } from './upload-queue'
+import { refusalOf, type UploadQueue } from './upload-queue'
 
 /** SAN-158 "Uploading" and "Failed": one row per file, with its progress or its reason. */
 export const UploadRows = ({ queue }: { queue: UploadQueue }) =>

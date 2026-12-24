@@ -1,16 +1,16 @@
 import { beforeEach, describe, expect, it } from 'vitest'
-import type { RenderResult } from 'vitest-browser-react'
 import { page, userEvent } from 'vitest/browser'
+import type { RenderResult } from 'vitest-browser-react'
 import { boardsKey } from '@/entities/issue/board-query'
 import type { BoardSettings } from '@/shared/api/client'
 import { renderApp } from '@/test/render-app'
 import {
+  inProjects,
   OPS,
   OPS_SETTINGS,
-  WEB_SETTINGS,
-  inProjects,
   problem,
   routeOf,
+  WEB_SETTINGS,
 } from '@/test/stub-api'
 
 const D2 =

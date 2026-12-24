@@ -1,9 +1,9 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { render, renderHook } from 'vitest-browser-react'
 import {
-  type Language,
   currentLanguage,
   defineMessages,
+  type Language,
   offeredLanguages,
   readStoredLanguage,
   readyOrTimeout,

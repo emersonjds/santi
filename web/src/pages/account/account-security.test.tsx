@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest'
-import type { RenderResult } from 'vitest-browser-react'
 import { page } from 'vitest/browser'
+import type { RenderResult } from 'vitest-browser-react'
 import { renderApp } from '@/test/render-app'
 import { problem, routeOf, signedIn } from '@/test/stub-api'
 

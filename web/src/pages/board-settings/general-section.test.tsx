@@ -2,12 +2,12 @@ import { beforeEach, describe, expect, it } from 'vitest'
 import { page } from 'vitest/browser'
 import { renderApp } from '@/test/render-app'
 import {
-  MEMBERS,
-  WEB,
-  WEB_SETTINGS,
   inProjects,
+  MEMBERS,
   problem,
   routeOf,
+  WEB,
+  WEB_SETTINGS,
 } from '@/test/stub-api'
 
 const HINT = 'Links and issue keys with WEB keep working after you change it.'

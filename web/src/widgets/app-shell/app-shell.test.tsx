@@ -1,12 +1,12 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import type { RenderResult } from 'vitest-browser-react'
 import { page, userEvent } from 'vitest/browser'
+import type { RenderResult } from 'vitest-browser-react'
 import type { MyProject } from '@/shared/api/client'
 import { renderApp } from '@/test/render-app'
 import {
+  inProjects,
   MY_OPS,
   MY_WEB,
-  inProjects,
   problem,
   routeOf,
   signedIn,

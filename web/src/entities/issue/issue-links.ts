@@ -4,12 +4,12 @@ import {
   useQueryClient,
 } from '@tanstack/react-query'
 import {
-  type CreateLink,
-  type IssueLink,
-  type Relation,
   api,
+  type CreateLink,
   dataOrThrow,
+  type IssueLink,
   okOrThrow,
+  type Relation,
 } from '@/shared/api/client'
 import { backlogKey } from './backlog-query'
 import { boardsKey } from './board-query'

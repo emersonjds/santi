@@ -4,10 +4,10 @@ import {
   queryOptions,
 } from '@tanstack/react-query'
 import {
-  type HomeView,
-  type MyItem,
   api,
   dataOrThrow,
+  type HomeView,
+  type MyItem,
 } from '@/shared/api/client'
 
 export const myProjectsQuery = queryOptions({

@@ -6,10 +6,10 @@ import { fullDateTime } from '@/entities/issue/comment-time'
 import { type IssueChange, useEditIssue } from '@/entities/issue/issue-edits'
 import { PriorityGlyph } from '@/entities/issue/issue-glyphs'
 import {
-  PRIORITY_LABEL,
-  TYPE_LABEL,
   isIssueType,
   isPriority,
+  PRIORITY_LABEL,
+  TYPE_LABEL,
 } from '@/entities/issue/labels'
 import { CATEGORY, statusesById } from '@/entities/issue/statuses'
 import { timeAgo } from '@/entities/issue/time-ago'
@@ -20,7 +20,7 @@ import {
 } from '@/entities/project/project-queries'
 import { sessionQuery, useTimeZone } from '@/entities/session/session-query'
 import { PersonName } from '@/entities/user/user-avatar'
-import { type Issue, fieldMessage } from '@/shared/api/client'
+import { fieldMessage, type Issue } from '@/shared/api/client'
 import { fullName, shortName } from '@/shared/lib/initials'
 import { cn } from '@/shared/lib/utils'
 import { Button } from '@/shared/ui/button'

@@ -1,6 +1,6 @@
 import { describe, expect, it, onTestFinished, vi } from 'vitest'
-import type { RenderResult } from 'vitest-browser-react'
 import { userEvent } from 'vitest/browser'
+import type { RenderResult } from 'vitest-browser-react'
 import { switchLanguage } from '@/shared/i18n/i18n'
 import { applyTheme } from '@/shared/lib/theme'
 import { renderApp } from '@/test/render-app'

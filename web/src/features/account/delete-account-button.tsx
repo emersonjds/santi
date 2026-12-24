@@ -1,4 +1,4 @@
-import { Suspense, lazy, useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { useT } from '@/shared/i18n/i18n'
 import { Button } from '@/shared/ui/button'
 import { messages } from './messages'

@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { page, userEvent } from 'vitest/browser'
 import { renderApp } from '@/test/render-app'
-import { WEB_BOARD, inProjects, issue, routeOf } from '@/test/stub-api'
+import { inProjects, issue, routeOf, WEB_BOARD } from '@/test/stub-api'
 
 const boardQueries = (requests: Request[]) =>
   requests

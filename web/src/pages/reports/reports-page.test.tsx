@@ -4,11 +4,11 @@ import type { Sprint, SprintTotals } from '@/shared/api/client'
 import { renderApp } from '@/test/render-app'
 import {
   ALICE,
-  WEB,
   inProjects,
   problem,
   routeOf,
   sprintReport,
+  WEB,
 } from '@/test/stub-api'
 
 const HISTORY = 'GET /api/projects/WEB/reports/sprints'

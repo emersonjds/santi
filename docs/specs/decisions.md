@@ -720,3 +720,16 @@ Winner: C (owner) — a seat cap cannot tell a startup from a team inside a corp
 - Until organizations exist (SAN-64) the workspace is the account that owns the projects.
 - Abandoned storage: 12 months without a sign-in, a warning, then attachments removed 30 days later; issues and history stay.
 - Full rules: `docs/specs/2026-11-18-pricing-model-design.md`.
+
+## D64 — Biome replaces ESLint and Prettier in the web app (SAN-252)
+
+One tool for lint and format: faster runs, one config (`web/biome.json`), fewer dependencies.
+- Formatter: same options as before (no semicolons, single quotes in JS, JSX, CSS and YAML, `es5` trailing commas, width 80, 2 spaces, LF). Biome breaks long CSS `calc()` chains differently; accepted.
+- Import order: the assist `organizeImports` with the former groups (tooling, React, forms, Radix, TanStack, packages, `@/app` down to `@/shared`, `@/test`, relative paths); it also merges duplicate imports, which replaces `no-duplicate-imports`.
+- Tailwind class order: `nursery/useTailwindSortedClasses` with `tailwind.mergeFunctions` `cn` and `clsx`; it runs in `pnpm format`. Like the old lint, it skips `src/shared/ui`.
+- FSD (D37): `style/noRestrictedImports` overrides per layer, same message.
+- D62 raw copy: the `no-restricted-syntax` selectors became the GritQL plugin `web/biome-plugins/raw-copy.grit`, scoped to the translated files.
+- `no-console` → `noConsole`; unused vars and imports → `noUnusedVariables` (leading `_` ignored, rest siblings ignored) and `noUnusedImports`; `consistent-type-imports` → `useImportType`; react-hooks → `useHookAtTopLevel` (error) and `useExhaustiveDependencies` (warn); react-refresh → `useComponentExportOnlyModules` (warn, constant exports allowed).
+- Biome's recommended rules that ESLint did not run (a11y, `noArrayIndexKey`, `noNonNullAssertion` and a few others) stay off; turning them on is a separate card.
+- Dropped with no Biome equivalent: `@tanstack/eslint-plugin-query` (`exhaustive-deps`, `no-rest-destructuring`, `stable-query-client`, `no-unstable-deps`, `infinite-query-property-order`, `no-void-query-fn`, `mutation-property-order`) and the React Compiler rules of `eslint-plugin-react-hooks` 7 (purity, refs, set-state-in-effect and the rest).
+- `git blame` skips the reformat commit through `.git-blame-ignore-revs`.

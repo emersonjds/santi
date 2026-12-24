@@ -2,13 +2,13 @@ import { beforeEach, describe, expect, it, vi } from 'vitest'
 import { page, userEvent } from 'vitest/browser'
 import { renderApp } from '@/test/render-app'
 import {
+  inProjects,
   MY_OPS,
   MY_WEB,
-  WEB,
-  WEB_SETTINGS,
-  inProjects,
   problem,
   routeOf,
+  WEB,
+  WEB_SETTINGS,
 } from '@/test/stub-api'
 
 const held = () => {
