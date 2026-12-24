@@ -3,7 +3,8 @@ import { useState } from 'react'
 /** A menu item leaves with its menu; the menu's trigger (Radix labels the menu with it) takes the focus back instead. */
 const openerOf = (active: Element | null) => {
   const menu = active?.closest('[role="menu"]')
-  const trigger = menu && document.getElementById(menu.getAttribute('aria-labelledby') ?? '')
+  const trigger =
+    menu && document.getElementById(menu.getAttribute('aria-labelledby') ?? '')
   return trigger ?? active
 }
 
