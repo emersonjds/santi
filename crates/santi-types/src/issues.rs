@@ -168,37 +168,6 @@ impl Priority {
     }
 }
 
-#[cfg(test)]
-mod tests {
-    use super::{IssueType, Priority};
-
-    #[test]
-    fn every_type_has_a_label() {
-        let labels: Vec<&str> = [
-            IssueType::Epic,
-            IssueType::Story,
-            IssueType::Task,
-            IssueType::Bug,
-            IssueType::Subtask,
-        ]
-        .map(IssueType::label)
-        .to_vec();
-        assert_eq!(labels, ["Epic", "Story", "Task", "Bug", "Subtask"]);
-    }
-
-    #[test]
-    fn every_priority_has_a_label() {
-        let labels = [
-            Priority::Urgent,
-            Priority::High,
-            Priority::Medium,
-            Priority::Low,
-        ]
-        .map(Priority::label);
-        assert_eq!(labels, ["Urgent", "High", "Medium", "Low"]);
-    }
-}
-
 #[derive(Debug, Clone, Default, Serialize, Deserialize, ToSchema)]
 #[serde(deny_unknown_fields)]
 pub struct MoveIssue {
@@ -306,4 +275,35 @@ pub const NO_PARENT: &str = "none";
 pub struct StatusFilter {
     #[serde(default)]
     pub status: Vec<StatusCategory>,
+}
+
+#[cfg(test)]
+mod tests {
+    use super::{IssueType, Priority};
+
+    #[test]
+    fn every_type_has_a_label() {
+        let labels: Vec<&str> = [
+            IssueType::Epic,
+            IssueType::Story,
+            IssueType::Task,
+            IssueType::Bug,
+            IssueType::Subtask,
+        ]
+        .map(IssueType::label)
+        .to_vec();
+        assert_eq!(labels, ["Epic", "Story", "Task", "Bug", "Subtask"]);
+    }
+
+    #[test]
+    fn every_priority_has_a_label() {
+        let labels = [
+            Priority::Urgent,
+            Priority::High,
+            Priority::Medium,
+            Priority::Low,
+        ]
+        .map(Priority::label);
+        assert_eq!(labels, ["Urgent", "High", "Medium", "Low"]);
+    }
 }

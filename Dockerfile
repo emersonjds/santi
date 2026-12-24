@@ -31,7 +31,7 @@ RUN cargo build --release --locked -p santi-server --bin santi-server \
     && mkdir -p /data/attachments
 
 # Static busybox gives the distroless image a wget for the healthcheck.
-FROM busybox:1.38-musl@sha256:80e38f9a1b39188b8bdb28879178edb322a4402b081a9aedda1924609decd6f6 AS busybox
+FROM busybox:1.38-musl@sha256:d08c8fa1bd2ff48a2e28bab531d5076edf66eed42730a526557206210ebe529c AS busybox
 
 FROM gcr.io/distroless/cc-debian13:nonroot@sha256:cb87acc574abe719b6e5c547384defa2f7b1f24af9605d3f618cf852495d8be2
 COPY --from=busybox /bin/busybox /usr/local/bin/wget
