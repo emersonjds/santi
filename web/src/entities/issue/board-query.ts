@@ -152,6 +152,8 @@ export const boardsKey = (projectKey: string) =>
 export const boardQuery = (projectKey: string, filters: BoardFilters) =>
   queryOptions({
     queryKey: [...boardsKey(projectKey), filters],
+    // Covers the gap between the route loader's prefetch and the page mounting.
+    staleTime: 1_000,
     queryFn: async () =>
       dataOrThrow(
         await api.GET('/api/projects/{key}/board', {
