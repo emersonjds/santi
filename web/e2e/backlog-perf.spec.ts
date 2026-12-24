@@ -66,12 +66,16 @@ test(`INP stays under ${INP_BUDGET} ms on a ${ISSUES}-issue backlog`, async ({
   const key = `Q${unique().slice(-6).toUpperCase()}`
   await page.evaluate(
     async ({ key, issues }) => {
-      const send = (method: string, path: string, body: unknown) =>
-        fetch(path, {
+      const send = async (method: string, path: string, body: unknown) => {
+        const response = await fetch(path, {
           method,
           headers: { 'content-type': 'application/json' },
           body: JSON.stringify(body),
         })
+        if (!response.ok)
+          throw new Error(`${method} ${path} answered ${response.status}`)
+        return response
+      }
       await send('POST', '/api/projects', {
         key,
         name: key,

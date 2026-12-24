@@ -69,14 +69,16 @@ test(`INP stays under ${INP_BUDGET} ms on a ${CARDS}-card column`, async ({
   // In Progress holds a second status, so the drop lands on a status zone (SB-17).
   const review = await page.evaluate(
     async ({ key, cards }) => {
-      const send = async (method: string, path: string, body: unknown) =>
-        (
-          await fetch(path, {
-            method,
-            headers: { 'content-type': 'application/json' },
-            body: JSON.stringify(body),
-          })
-        ).json()
+      const send = async (method: string, path: string, body: unknown) => {
+        const response = await fetch(path, {
+          method,
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify(body),
+        })
+        if (!response.ok)
+          throw new Error(`${method} ${path} answered ${response.status}`)
+        return response.json()
+      }
       await send('POST', '/api/projects', {
         key,
         name: key,
