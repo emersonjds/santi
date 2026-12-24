@@ -1,4 +1,4 @@
-import { describe, expect, it, vi } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 import { renderApp } from '@/test/render-app'
 import { ALICE, problem, routeOf, signedIn } from '@/test/stub-api'
 
@@ -13,6 +13,8 @@ const EXPORT = {
 }
 
 describe('your data', () => {
+  afterEach(() => vi.restoreAllMocks())
+
   it('downloads the account export as a JSON file', async () => {
     const requests = signedIn({
       'GET /api/tokens': { status: 200, body: [] },
