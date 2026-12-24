@@ -10,7 +10,9 @@ export const renderApp = async (path: string) => {
   resetUploads()
   const history = createMemoryHistory({ initialEntries: [path] })
   const { queryClient, router } = createApp(history)
-  queryClient.setDefaultOptions({ queries: { retry: false } })
+  queryClient.setDefaultOptions({
+    queries: { ...queryClient.getDefaultOptions().queries, retry: false },
+  })
   const screen = await render(<App queryClient={queryClient} router={router} />)
   return { screen, router, queryClient }
 }
