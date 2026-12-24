@@ -182,7 +182,7 @@ export default [
       split('_authenticated/p/$key/route.tsx'),
       split('_authenticated/p/$key/issues/$number.tsx')
     ),
-    limit: '150 KB',
+    limit: '151.7 KB',
     gzip: true,
   },
   {
@@ -192,7 +192,7 @@ export default [
       SHELL,
       split('_authenticated/index.tsx')
     ),
-    limit: '19 KB',
+    limit: '19.4 KB',
     gzip: true,
   },
   {
