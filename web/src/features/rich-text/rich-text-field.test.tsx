@@ -28,7 +28,8 @@ const Field = ({ initial = '' }: { initial?: string }) => {
   )
 }
 
-describe('rich text field before the editor chunk', () => {
+// In order: once the chunk is in, every later field in this file starts as the editor.
+describe('rich text field before the editor chunk', { shuffle: false }, () => {
   afterEach(() => vi.unstubAllGlobals())
 
   it('is a working textarea that saves with Mod-Enter and cancels with Esc', async () => {
@@ -85,7 +86,6 @@ describe('rich text field before the editor chunk', () => {
     await expect.element(field).toHaveValue(latest)
   })
 
-  // Last: once the chunk is in, every later field in this file starts as the editor.
   it('hands the text and the caret to the editor once its chunk is in', async () => {
     let idle = () => {}
     vi.stubGlobal('requestIdleCallback', (run: () => void) => {

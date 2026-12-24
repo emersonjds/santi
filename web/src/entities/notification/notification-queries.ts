@@ -11,6 +11,7 @@ export const unreadCountQuery = queryOptions({
   refetchInterval: 60_000,
   refetchIntervalInBackground: false,
   refetchOnWindowFocus: true,
+  staleTime: 0,
 })
 
 export const notificationsQuery = (filter: NotificationFilter = {}) =>
