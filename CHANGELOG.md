@@ -10,6 +10,19 @@ UI moves to its own repository.
 
 ## [Unreleased]
 
+## [0.36.0] - 2026-12-19
+
+> Biome replaces ESLint and Prettier in the web app, with the same rules and formatting.
+
+### Changed
+
+- Web tooling: Biome 2 now lints and formats `web/` in place of ESLint, typescript-eslint, the React and TanStack plugins and Prettier. The formatter options, import order, Tailwind class order and FSD import boundaries are the same; `pnpm lint`, `pnpm format` and `pnpm format:check` keep their names. The one-time reformat is listed in `.git-blame-ignore-revs`.
+- Dependency updates for the web, the Rust workspace and the CI actions.
+
+### Upgrade notes
+
+- Contributors: install the Biome editor extension (`biomejs.biome`) and remove the ESLint and Prettier ones for this repository. Run `git config blame.ignoreRevsFile .git-blame-ignore-revs` to skip the reformat in `git blame`. The `@tanstack/eslint-plugin-query` rules have no Biome equivalent and are gone.
+
 ## [0.35.1] - 2026-11-26
 
 > Security patch: `url` 2.5.9 closes RUSTSEC-2026-0592, plus routine dependency updates.
