@@ -161,6 +161,14 @@ jobs:
           exit 1
       - run: pnpm e2e
         working-directory: web
+      - name: Specs changed by the PR pass three times in a row
+        if: github.event_name == 'pull_request'
+        run: |
+          git fetch --no-tags --depth=1 origin "$BASE_REF"
+          pnpm exec playwright test --only-changed="origin/$BASE_REF" --repeat-each=3 --pass-with-no-tests
+        working-directory: web
+        env:
+          BASE_REF: ${{ github.base_ref }}
 
   docker:
     runs-on: ubuntu-latest

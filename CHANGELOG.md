@@ -10,6 +10,20 @@ UI moves to its own repository.
 
 ## [Unreleased]
 
+## [0.36.2] - 2026-12-24
+
+> Tighter regression gate: flaky end-to-end tests fail CI, and unit tests run in random order every night.
+
+### Fixed
+
+- Web: the first visit to a backlog or board no longer asks the server twice for the same data; a prefetched query stays fresh for one second, enough for the page to mount.
+- Web: closing a dialog opened from a menu item (such as Delete) gives the focus back to the menu's button instead of dropping it on the page.
+
+### Changed
+
+- CI: Playwright fails on flaky tests, and a pull request runs the end-to-end specs it changed three times in a row.
+- CI: a nightly workflow runs the unit tests in random order; tests that leaked state into the next one now reset it.
+
 ## [0.36.1] - 2026-12-24
 
 > Routine dependency updates and a CI fix for the newer clippy.

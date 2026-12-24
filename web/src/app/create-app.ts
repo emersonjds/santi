@@ -24,6 +24,7 @@ export const createApp = (history?: RouterHistory) => {
     mutationCache: new MutationCache({ onError }),
     defaultOptions: {
       queries: {
+        staleTime: 1_000,
         retry: (failures, error) =>
           !(error instanceof ApiError && error.status < 500) &&
           failures < MAX_RETRIES,
