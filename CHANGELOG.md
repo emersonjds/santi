@@ -10,6 +10,18 @@ UI moves to its own repository.
 
 ## [Unreleased]
 
+## [0.36.1] - 2026-12-24
+
+> Routine dependency updates and a CI fix for the newer clippy.
+
+### Fixed
+
+- CI: the newer stable clippy (`items_after_test_module`) failed the check job; the issues test module in `santi-types` moved to the end of its file.
+
+### Changed
+
+- Dependency updates for the web (18 packages, lockfile deduplicated), the Rust workspace, the CI actions and the busybox image. The rich text editor and welcome tour chunks grew with them; their size budgets now match the measured size.
+
 ## [0.36.0] - 2026-12-19
 
 > Biome replaces ESLint and Prettier in the web app, with the same rules and formatting.
