@@ -28,5 +28,5 @@ jobs:
           cache-dependency-path: web/pnpm-lock.yaml
       - run: pnpm install --frozen-lockfile
       - run: pnpm exec playwright install --with-deps chromium
-      - name: Unit tests in random order, so order dependence shows up
-        run: pnpm test --sequence.shuffle
+      - name: Unit tests in random order and under coverage, as slow as the PR job, so order and timing dependence show up
+        run: pnpm test:coverage --sequence.shuffle
