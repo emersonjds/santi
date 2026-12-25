@@ -41,6 +41,17 @@ vi.mock('./backlog-row', async (importOriginal) => {
   }
 })
 
+const rowRenderCount = () =>
+  [...rowRenders.values()].reduce((sum, renders) => sum + renders, 0)
+
+// dnd-kit renders every row once more after its layer mounts; a frame without row renders means it settled.
+const rowsSettled = async () => {
+  for (let before = -1; before !== rowRenderCount(); ) {
+    before = rowRenderCount()
+    await new Promise(requestAnimationFrame)
+  }
+}
+
 const bodiesOf = (requests: Request[], route: string) =>
   Promise.all(
     requests
@@ -214,6 +225,7 @@ describe('backlog drag layer', () => {
     await expect
       .element(backlog.getByRole('button', { name: 'Drag WEB-7' }))
       .toBeVisible()
+    await rowsSettled()
 
     rowRenders.clear()
     await backlog.getByRole('button', { name: 'Edit summary of WEB-7' }).click()
