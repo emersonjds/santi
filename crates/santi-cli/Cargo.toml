@@ -21,7 +21,7 @@ rmcp.workspace = true
 schemars.workspace = true
 serde.workspace = true
 serde_json.workspace = true
-rpassword = "7"
+rpassword = "8"
 sha2.workspace = true
 tokio = { workspace = true, features = ["fs", "io-std", "signal", "sync"] }
 toml.workspace = true
